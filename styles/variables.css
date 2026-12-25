@@ -1,18 +1,18 @@
 :root {
-  --main-font: 'IBM Plex mono', monospace;
+  --bg-color: #000028;
+  --bg-image: url(../images/cover-image-dark.png);
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --heading-color: #ff0070;
+  --highlight-color: #000028;
+  --hover-color: rgb(255 0 112 / 0.4);
+  --rec-display: flex;
+  --font-family: 'IBM Plex Mono', monospace;
   --font-size: 18px;
   --page-padding: 10px;
   --cover-height: 668px;
   --title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
-  --bg-color: #000028;
-  --bg-image: url('../images/cover-image-dark.png');
-  --text-color: #f1b2ce;
-  --accent-color: #ff0070;
-  --accent-faded-color: #ff007066;
-  --heading-color: #ff0070;
-  --title-color: #db00ff;
-  --decor-text-color: #000028;
-  --rec-display: flex;
 }
 
 @media (width >= 768px) {
